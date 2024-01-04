@@ -204,28 +204,43 @@ hese tools are used by forensic specialist to recover information from any syste
 ![image](https://github.com/ddeepika42/CYBER_LAB/assets/59677495/18e43ba1-24f2-4773-af41-b6ba17d0d1c8)
 
 * Hashdeep
+
+![image](https://github.com/ddeepika42/CYBER_LAB/assets/59677495/fe2a4756-c9ed-49e6-944b-4ecabaa24502)
+
 * bulk_extractor
+
+![image](https://github.com/ddeepika42/CYBER_LAB/assets/59677495/b9d3b696-65c2-4572-9384-b6fe096290cf)
+
 * autopsy
 
 ## 12. Reporting Tools:
 After all the assessment and vulnerability testing analysts have to report all those to the client in an organised and authenticated way. These tools develop statistics and information to help in analysing.
 
 * cherrytree
+
+![image](https://github.com/ddeepika42/CYBER_LAB/assets/59677495/42cd2064-f09d-4e0e-8047-e729c60ebdac)
+
 * cutycat
+
+![image](https://github.com/ddeepika42/CYBER_LAB/assets/59677495/4e7dc528-f33c-4879-990c-96256ec97c6f)
+
 * pipal
+
+![image](https://github.com/ddeepika42/CYBER_LAB/assets/59677495/89b4859c-7fe6-4b82-8f7a-74d9878994b7)
+
 * faraday start
 
 ## 13. Social Engineering:
 These tools generate similar services that people use in daily life and extract personal information using those fake services. These tools use and manipulate human behavior for information gathering. 
 
 * msf payload creator
+
+![image](https://github.com/ddeepika42/CYBER_LAB/assets/59677495/e73cb0ac-cd05-4437-8ca2-6d879a267c0f)
+
 * SET(social engineering toolkit)
 
 
-B. msfvenom
-we have listed some tools that aim to streamline the
-payload generation process for penetration testing.
-![image](https://github.com/ddeepika42/CYBER_LAB/assets/59677495/e73cb0ac-cd05-4437-8ca2-6d879a267c0f)
+
 
 
 
