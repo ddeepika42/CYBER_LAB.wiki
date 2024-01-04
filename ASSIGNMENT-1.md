@@ -84,58 +84,125 @@ These applications are made to access the database and analyze it for different 
 * sqlmap 
 Sqlmap is the most famous database assessment tool. This tool injects SQL injection for scanning, detecting, and exploitation.
 
+![image](https://github.com/ddeepika42/CYBER_LAB/assets/59677495/59968bc3-07ea-4806-a6dd-3cf432a36de9)
+
+
 ## 5. Password Attacks:
 These are basically a collection of tools that could handle the wordlist or password list to be checked on any login credentials through different services and protocols.
 
 
 * john
+
+![image](https://github.com/ddeepika42/CYBER_LAB/assets/59677495/00348f92-0cff-4400-a508-e570fd280ac9)
+![image](https://github.com/ddeepika42/CYBER_LAB/assets/59677495/33f6d4d1-6dbb-4e1b-ad7b-09119eed16b9)
+
 * hashcat
+
+![image](https://github.com/ddeepika42/CYBER_LAB/assets/59677495/56e08867-16b4-4f67-a87d-f53547eec9cd)
+![image](https://github.com/ddeepika42/CYBER_LAB/assets/59677495/5b459693-2e68-4c9c-ab59-1b92ea2a649a)
+
 * hydra
+
+![image](https://github.com/ddeepika42/CYBER_LAB/assets/59677495/1b947a8a-b38b-406b-993b-178df495854a)
+![image](https://github.com/ddeepika42/CYBER_LAB/assets/59677495/9d4c5c60-2880-44e1-a777-a95be51045ad)
+
 * ncrack
+
+![image](https://github.com/ddeepika42/CYBER_LAB/assets/59677495/f0851988-22d0-4074-b577-c2838e26e0ab)
+
 
 ## 6. Wireless Attacks:
 These tools are wireless security crackers, like breaking wifi – routers, working and manipulating access points.
 eg: The Victim is connected to a compromised access point or a fake access point then it can be used as a Man-in-The-Middle attack.
 
 * kismit
+
+![image](https://github.com/ddeepika42/CYBER_LAB/assets/59677495/1a10f541-d39d-42e1-a75e-cf0a6944310b)
+![image](https://github.com/ddeepika42/CYBER_LAB/assets/59677495/ef10715b-abad-4de7-a097-127e110fc07e)
+
 * wifite
+
+![image](https://github.com/ddeepika42/CYBER_LAB/assets/59677495/3c778467-c20c-4555-9c03-e3105b9b531e)
+
 * reaver
+
+![image](https://github.com/ddeepika42/CYBER_LAB/assets/59677495/0b603b4c-7970-4a6a-9759-8858d4622d6c)
+
 * pixiewps
+
+![image](https://github.com/ddeepika42/CYBER_LAB/assets/59677495/d0ac3ee5-7658-4d25-91d3-00b40d9e0a20)
+
 
 ## 7. Reverse Engineering:
 Reverse Engineering is to break down the layers of the applications or software. This is used in creating cracks and patches for different software and services. These tools reach the source code of the application, understand its working and manipulate according to needs.
 
 * nasm shell
+
+
 * radare2
+
+![image](https://github.com/ddeepika42/CYBER_LAB/assets/59677495/610ef836-f35b-4bff-916d-95655699b89d)
+
 
 ## 8. Exploitation Tools:
 These tools are used to exploit different systems like personal computers and mobile phones. These tools can generate payloads for the vulnerable system and through those payloads information from the devices can be exploited.
 
 * Metasploit
+
+![image](https://github.com/ddeepika42/CYBER_LAB/assets/59677495/e4141b37-991f-4c88-bb0f-53de2793ee54)
+![image](https://github.com/ddeepika42/CYBER_LAB/assets/59677495/539061d2-f9bc-4d9a-88a6-dd246da33a66)
+
 * Searchsploit
+
+![image](https://github.com/ddeepika42/CYBER_LAB/assets/59677495/89accf2d-c2e8-45ff-9254-a620eb484a11)
+
 * Social engineering toolkit(root)
+
+![image](https://github.com/ddeepika42/CYBER_LAB/assets/59677495/d70ed314-cbf9-4ea5-b0ea-97fd9425d1b3)
+
 * sqlmap
+
 
 ## 9. Sniffing and Spoofing:
 Secretly accessing any unauthorized data over network is sniffing. Hiding real identity and creating fake identity and use it for any illegal or unauthorized work is spoofing.
 
 * wireshark
+
+![image](https://github.com/ddeepika42/CYBER_LAB/assets/59677495/fbab06e9-f074-42e7-afdb-324982a8cf6d)
+
 * minicom
+
+![image](https://github.com/ddeepika42/CYBER_LAB/assets/59677495/cc449671-4b7c-41f9-8753-1d5d3e705bfa)
+
 * tcpdump
-* minicom
+
+![image](https://github.com/ddeepika42/CYBER_LAB/assets/59677495/f29408c7-9402-4c76-addd-984ab6f2cabe)
 
 ## 10. Post Exploitation:
 These tools use back doors to get back to the vulnerable system i.e. to maintain access to the machine. These are useful or mostly used after an attack has previously been made on the victim’s machine.
 
 * Powersploit
+
+![image](https://github.com/ddeepika42/CYBER_LAB/assets/59677495/003b3c60-888d-4af0-9ac8-9fcdfb66b814)
+
 * Powershell empire
+
+![image](https://github.com/ddeepika42/CYBER_LAB/assets/59677495/69dcecc1-572a-4378-8bf8-c7719f7b4a74)
+
 * starkiller
+
+![image](https://github.com/ddeepika42/CYBER_LAB/assets/59677495/13e153dd-3d24-468d-a3d7-670c2f293c8f)
+![image](https://github.com/ddeepika42/CYBER_LAB/assets/59677495/c1f595cf-7e6b-4248-bbcd-f5c39e226a32)
+
 * weevely
 
 ## 11. Forensics:
 hese tools are used by forensic specialist to recover information from any system or storage devices. This helps in collecting information during evidence searching for any cybercrime.
 
 * Binwalk
+
+![image](https://github.com/ddeepika42/CYBER_LAB/assets/59677495/18e43ba1-24f2-4773-af41-b6ba17d0d1c8)
+
 * Hashdeep
 * bulk_extractor
 * autopsy
@@ -154,11 +221,6 @@ These tools generate similar services that people use in daily life and extract 
 * msf payload creator
 * SET(social engineering toolkit)
 
-
-## PENETRATION TOOLS
-A. Social Engineering Toolkit (SET)
-
-![image](https://github.com/ddeepika42/CYBER_LAB/assets/59677495/d70ed314-cbf9-4ea5-b0ea-97fd9425d1b3)
 
 B. msfvenom
 we have listed some tools that aim to streamline the
