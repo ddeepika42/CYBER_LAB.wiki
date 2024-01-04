@@ -100,8 +100,27 @@ These tools use back doors to get back to the vulnerable system i.e. to maintain
 * starkiller
 * weevely
 
-##
+## 11. Forensics:
+hese tools are used by forensic specialist to recover information from any system or storage devices. This helps in collecting information during evidence searching for any cybercrime.
 
+* Binwalk
+* Hashdeep
+* bulk_extractor
+* autopsy
+
+## 12. Reporting Tools:
+After all the assessment and vulnerability testing analysts have to report all those to the client in an organised and authenticated way. These tools develop statistics and information to help in analysing.
+
+* cherrytree
+* cutycat
+* pipal
+* faraday start
+
+## 13. Social Engineering:
+These tools generate similar services that people use in daily life and extract personal information using those fake services. These tools use and manipulate human behavior for information gathering. 
+
+* msf payload creator
+* SET(social engineering toolkit)
 
 
 ## PENETRATION TOOLS
